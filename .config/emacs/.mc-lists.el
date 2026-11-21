@@ -4,9 +4,11 @@
 
 (setq mc/cmds-to-run-for-all
       '(
+	backward-sexp
 	beginning-of-visual-line
 	cycle-spacing
 	end-of-visual-line
+	forward-sexp
 	helix-go-end-line
 	helix-insert
 	helix-insert-exit
@@ -17,4 +19,5 @@
 
 (setq mc/cmds-to-run-once
       '(
+	electric-pair-delete-pair
 	))

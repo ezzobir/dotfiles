@@ -1,0 +1,2 @@
+;; Generated package description from typst-ts-mode.el  -*- mode: lisp-data; no-byte-compile: t; lexical-binding:t -*-
+(define-package "typst-ts-mode" "0.12.3" "Tree Sitter support for Typst" '((emacs "29.1")) :commit "5fc2e73e0391903272509452d5c12e3104face99" :authors '(("Ziqi Yang" . "mr.meowking@anche.no")) :maintainer '(("Ziqi Yang" . "mr.meowking@anche.no") ("Huan Nguyen" . "nguyenthieuhuan@gmail.com")) :keywords '("typst" "languages" "tree-sitter") :url "https://codeberg.org/meow_king/typst-ts-mode")
