@@ -2,7 +2,7 @@
 
 ;; ----- ido-last-directory-list -----
 (
- ("/home/ezzobir/efs/programming/" . "cplusplus/")
+ ("/home/ezzobir/efs/programming/" . "typst/")
  ("/home/ezzobir/efs/" . "programming/")
  ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/series/ch02_statistics_exercices/exercices/" . "plots/")
  ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/series/ch02_statistics_exercices/" . "exercices/")
@@ -10,6 +10,7 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/ezzobir/efs/programming/typst/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/exercices/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/1/02_1l/s1/interos_exams/2026-2027/exam_1l_s1/"
@@ -23,7 +24,6 @@
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/home_works/ch02_wajib_manzili/wajib/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/1/02_1l/s1/home_works/ch02_wajib_manzili/wajib/exercices/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/1/02_1l/s1/home_works/ch02_wajib_manzili/wajib/"
- "/home/ezzobir/efs/programming/typst/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/1/02_1l/s1/series/ch01_arithmetic_and_numbers/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/1/02_1l/s1/series/ch01_arithmetic_and_numbers/exercices/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/series/ch02_statistics_exercices/exercices/plots/"
@@ -31,6 +31,7 @@
 
 ;; ----- ido-work-file-list -----
 (
+ "main.typ"
  "ex2.typ"
  "ex1.typ"
  "temp.typ"
@@ -40,7 +41,6 @@
  "ex4.typ"
  "exam_1l_s1.typ"
  "p.cpp"
- "ex29.typ"
 )
 
 ;; ----- ido-dir-file-cache -----
