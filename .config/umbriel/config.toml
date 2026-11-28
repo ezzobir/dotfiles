@@ -65,7 +65,10 @@ xwayland = true
 # Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
 # https://docs.noctalia.dev/umbriel/outputs/
 #
-# [output.DP-1]
+[output.eDP-1]
+# workspaces = ["TERM", "WEB", "CODE", "CHAT", "MISC"]
+# workspaces = ["1", "2", "3", "4", "5"]
+workspaces = 6
 # mode = "2560x1440@144"
 # position = [0, 0]
 # scale = 1.25

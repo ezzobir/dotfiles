@@ -11,8 +11,8 @@
      default))
  '(package-selected-packages
    '(## anzu avy change-inner embrace expand-region flx ghostel
-	gruber-darker-ayu-theme gruber-darker-theme markdown-mode
-	multiple-cursors sexy-theme typst-ts-mode)))
+	gruber-darker-theme markdown-mode multiple-cursors
+	typst-ts-mode)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
