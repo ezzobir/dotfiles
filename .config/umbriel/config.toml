@@ -16,7 +16,7 @@
 files = []
 
 [include.optional]
-files = []
+files = ["noctalia.toml"]
 
 # ==============================================================================
 # General
@@ -165,6 +165,8 @@ radius = 3
 #
 [input.keyboard]
 numlock_toggle = true
+layout = "us,ara"
+options = "grp:win_space_toggle"
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
 #
@@ -196,6 +198,7 @@ numlock_toggle = true
 
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+T" = { action = "spawn kitty", repeat = false }
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Shift+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
@@ -233,12 +236,12 @@ numlock_toggle = true
 "Mod+Shift+L" = "column-move-right"
 
 # Window state and layout
-"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Minus" = "window-modify-primary-extent -0.02"
@@ -285,10 +288,10 @@ numlock_toggle = true
 "Mod+Shift+9" = "window-move-to-workspace 9"
 
 # Scratchpad
-"Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Space" = "scratchpad-toggle"
-"Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
-"Mod+Tab" = "scratchpad-focus-next"
+"Mod+Shift+S" = { action = "window-move-to-scratchpad", repeat = false }
+"Mod+S" = "scratchpad-toggle"
+"Mod+Ctrl+S" = { action = "window-restore-from-scratchpad", repeat = false }
+# "Mod+Tab" = "scratchpad-focus-next"
 
 # ==============================================================================
 # Layout
@@ -298,7 +301,7 @@ numlock_toggle = true
 # https://docs.noctalia.dev/umbriel/layout/
 [layout]
 # mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
-extent_presets = [1, 0.5]
+extent_presets = [0.5, 1]
 
 # What a tiled or stacking window's own maximize button does: "column" uses
 # normal layout maximize; "edges" fills the usable area without struts, gaps,
