@@ -129,8 +129,8 @@ alias p='python'
 # -----------------------------------------------------
 alias confb='helix ~/.bashrc'
 alias conff='helix ~/.config/fish/config.fish'
-alias confa='helix ~/.config/alacritty/alacritty.toml'
-alias confn='helix ~/.config/niri/config.kdl'
+alias confk='helix ~/.config/kitty/kitty.conf'
+alias confu='helix ~/.config/umbriel/config.toml'
 # -----------------------------------------------------
 # END EDIT CONFIG FILES
 

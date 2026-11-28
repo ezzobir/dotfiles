@@ -97,8 +97,7 @@ alias clock='tty-clock -c'
 alias confb='helix ~/.bashrc'
 alias conff='helix ~/.config/fish/config.fish'
 alias confk='helix ~/.config/kitty/kitty.conf'
-alias confh='helix ~/.config/hypr/hyprland.conf'
-alias confi3='helix ~/.config/i3/config'
+alias confu='helix ~/.config/umbriel/config.toml'
 
 # -----------------------------------------------------
 # FLATPAK APPS

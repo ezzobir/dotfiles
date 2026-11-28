@@ -25,7 +25,7 @@ files = []
 #
 [general]
 autostart = ["noctalia", "kitty"]
-# xwayland = false
+xwayland = true
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
 # xwayland_native_resolution = true
 # Umbriel announces the X11 interface scale and cursor theme through XSETTINGS.
@@ -197,7 +197,7 @@ numlock_toggle = true
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
