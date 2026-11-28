@@ -1,5 +1,6 @@
 
-theme = "modus_vivendi_deuteranopia"
+# theme = "modus_vivendi_deuteranopia"
+theme = "gruber-darker"
 
 [editor]
 

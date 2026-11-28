@@ -1,17 +1,8 @@
-# Umbriel starting configuration
-#
-# Copy this file to ~/.config/umbriel/config.toml. Most changes apply when the
-# file is saved. Check edits with `umbriel config validate`.
-#
-# Complete reference: https://docs.noctalia.dev/umbriel/
-#
-# Commented settings below are examples, not built-in defaults.
-
-# ==============================================================================
 # Includes
 
 # Optional split configuration
 # https://docs.noctalia.dev/umbriel/configuration/#include
+
 [include]
 files = []
 
@@ -22,7 +13,7 @@ files = ["noctalia.toml"]
 # General
 # Optional session examples. XWayland support is enabled by default.
 # https://docs.noctalia.dev/umbriel/configuration/#general
-#
+
 [general]
 autostart = ["noctalia", "kitty"]
 xwayland = true
@@ -64,7 +55,7 @@ xwayland = true
 # Outputs
 # Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
 # https://docs.noctalia.dev/umbriel/outputs/
-#
+
 [output.eDP-1]
 # workspaces = ["TERM", "WEB", "CODE", "CHAT", "MISC"]
 # workspaces = ["1", "2", "3", "4", "5"]
@@ -82,7 +73,7 @@ workspaces = 6
 # Appearance
 # Blur uses a smaller radius than the built-in default.
 # https://docs.noctalia.dev/umbriel/appearance/
-#
+
 [appearance.blur]
 radius = 3
 
@@ -127,7 +118,7 @@ radius = 3
 # scale with overview zoom. Include a bundled preset (adjust /usr for the
 # package prefix), then select it by name.
 # https://docs.noctalia.dev/umbriel/effects/
-#
+
 # [include]
 # files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
 # For a cursor tail, include /usr/share/umbriel/effects/cursor/trail/effect.toml
@@ -138,7 +129,7 @@ radius = 3
 # external effect-audio v2 producer with 64 spectrum bands. Umbriel does not capture audio.
 # Pools accept matching presets defined/included separately. This one-member
 # example uses the bundled pulse preset; add other border names to choose.
-#
+
 # [effects.pool.borders]
 # kind = "border"
 # choose = ["pulse"]
@@ -148,7 +139,7 @@ radius = 3
 # "Mod+Shift+E" = "effect-border-cycle borders"
 # "Mod+Ctrl+E" = "effect-border-toggle"
 # "Mod+Alt+E" = "effect-border-reset"
-#
+
 # [effects]
 # border = "pulse"
 # Draw the border on every decorated, non-urgent, non-fullscreen window, not
@@ -163,7 +154,7 @@ radius = 3
 # Input
 # Enable NumLock for the first physical keyboard; later devices inherit current locks.
 # https://docs.noctalia.dev/umbriel/input/
-#
+
 # [input]
 #
 [input.keyboard]
@@ -172,13 +163,13 @@ layout = "us,ara"
 options = "grp:win_space_toggle"
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
-#
+
 # [input.focus]
 # follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
 # hover_raises = false # Hover focuses only; clicks and keybinds raise.
 
 # Confine touch input to one display.
-#
+
 # [input.touch]
 # enabled = true
 # map_to_output = "eDP-1"
@@ -186,7 +177,7 @@ options = "grp:win_space_toggle"
 # ==============================================================================
 # Global shortcut overrides use exact application and shortcut IDs.
 # An empty value disables a shortcut; new IDs still require physical approval.
-#
+
 # [global_shortcuts."org.example.App"]
 # "push-to-talk" = "Mod+Shift+M"
 # "toggle-overlay" = ""
@@ -197,19 +188,27 @@ options = "grp:win_space_toggle"
 # should remain available is listed here.
 # Syntax: https://docs.noctalia.dev/umbriel/keybinds/
 # Actions: https://docs.noctalia.dev/umbriel/actions/
+
 [keybinds]
 
 # Applications and session
+
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+T" = { action = "spawn kitty", repeat = false }
+
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
+
+# "Mod+C" = "spawn noctalia msg setting-toggle"
+
 "Mod+Shift+Q" = { action = "window-close", repeat = false }
-"Mod+Escape" = "session-quit"
-"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+# "Mod+Escape" = "session-quit"
+# "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
 # https://docs.noctalia.dev/noctalia/compositor-settings/umbriel
+
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
@@ -220,50 +219,69 @@ options = "grp:win_space_toggle"
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 # Focus and movement
+
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
 "Mod+Right" = "window-focus-right"
+
 "Mod+H" = "window-focus-left"
 "Mod+J" = "window-focus-down"
 "Mod+K" = "window-focus-up"
 "Mod+L" = "window-focus-right"
+
 "Mod+F1" = "window-focus-next"
+
+"Mod+WheelUp" = "window-focus-left"
+"Mod+WheelDown" = "window-focus-right"
+
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
+
 "Mod+Shift+H" = "column-move-left"
-"Mod+Shift+J" = "window-move-down"
-"Mod+Shift+K" = "window-move-up"
 "Mod+Shift+L" = "column-move-right"
 
-# Window state and layout
-"Mod+V" = { action = "window-toggle-floating", repeat = false }
-"Mod+Shift+T" = { action = "window-focus-switch-floating", repeat = false }
-"Mod+P" = { action = "window-toggle-pinned", repeat = false }
-"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+F" = { action = "window-toggle-maximize", repeat = false }
-"Mod+Ctrl+F" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+R" = "window-cycle-primary-extent"
-"Mod+Shift+R" = "window-cycle-primary-extent-back"
-"Mod+Minus" = "window-modify-primary-extent -0.02"
-"Mod+Equal" = "window-modify-primary-extent +0.02"
-"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
-"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Ctrl+H" = "window-move-left"
+"Mod+Ctrl+J" = "window-move-down"
+"Mod+Ctrl+K" = "window-move-up"
+"Mod+Ctrl+L" = "window-move-right"
+
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
 "Mod+Ctrl+Comma" = "window-consume-from-left"
 "Mod+Ctrl+Period" = "window-consume-from-right"
-# Needs layout.mode = "dwindle".
-# "Mod+Alt+T" = "layout-toggle-split"
+
+# Tab groups
+
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
-"Mod+Alt+Right" = "column-focus-tab-next"
-"Mod+Alt+Left" = "column-focus-tab-previous"
-"Mod+Alt+L" = "column-focus-tab-next"
-"Mod+Alt+H" = "column-focus-tab-previous"
-"Mod+WheelUp" = "window-focus-left"
-"Mod+WheelDown" = "window-focus-right"
+
+"Alt+Right" = "column-focus-tab-next"
+"Alt+Left" = "column-focus-tab-previous"
+
+"Alt+L" = "column-focus-tab-next"
+"Alt+H" = "column-focus-tab-previous"
+"Alt+Shift+H" = "column-move-tab-previous"
+"Alt+Shift+L" = "column-move-tab-next"
+
+# Window state and layout
+
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+Shift+V" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Ctrl+F" = { action = "window-toggle-fullscreen", repeat = false }
+
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+
 "Mod+O" = { action = "overview-toggle", repeat = false }
 
 # Workspaces
