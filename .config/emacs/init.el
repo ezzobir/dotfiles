@@ -35,10 +35,9 @@
 
 ;; THEME
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-(add-to-list 'custom-theme-load-path "/home/ezzobir/.config/emacs/themes")
-(load-theme 'noctalia t)
-;; (load-theme 'modus-vivendi-deuteranopia t)
-; (load-theme 'gruber-darker t)
+;; (add-to-list 'custom-theme-load-path "/home/ezzobir/.config/emacs/themes")
+;; (load-theme 'noctalia t)
+(load-theme 'modus-vivendi-deuteranopia t)
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 ;; TRANSPARENCY
