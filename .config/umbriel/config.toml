@@ -1,7 +1,6 @@
+# ==============================================================================
 # Includes
-
-# Optional split configuration
-# https://docs.noctalia.dev/umbriel/configuration/#include
+# ==============================================================================
 
 [include]
 files = []
@@ -11,10 +10,11 @@ files = ["noctalia.toml"]
 
 # ==============================================================================
 # General
-# Optional session examples. XWayland support is enabled by default.
-# https://docs.noctalia.dev/umbriel/configuration/#general
+# ==============================================================================
 
 [general]
+mod_key = "Super"
+show_cheatsheet = false
 autostart = ["noctalia", "kitty"]
 xwayland = true
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.
@@ -27,32 +27,39 @@ xwayland = true
 # NVIDIA outputs without explicit synchronization wait for GPU rendering by default.
 # Disable this workaround if it causes stuttering or frame drops.
 # nvidia_sync_workaround = false
-# Modal dialogs hang on their parent window and follow it. Turn this off to keep them ordinary windows.
-# attach_modal_dialogs = false
+# Modal dialogs hang on their parent window and follow it. Turn this off to keep them ordinary windows.# attach_modal_dialogs = false
 
 # ==============================================================================
-# Lid events
-# Remove the laptop panel from the desktop while the lid is closed, then
-# restore it when the lid opens. Replace eDP-1 with the name from
-# `umbriel outputs`.
-# https://docs.noctalia.dev/umbriel/configuration/#events
-#
+# Environment
+# ==============================================================================
+
+[environment]
+QT_QPA_PLATFORM = "wayland"
+
+
+# ==============================================================================
 # [events]
+# ==============================================================================
+# 
 # lid_close = "umbriel msg output-disable eDP-1"
 # lid_open = "umbriel msg output-enable eDP-1"
 
 # ==============================================================================
 # Screencast
+# ==============================================================================
+ 
 # By default, the first target-changing action during an active share asks for
 # confirmation. Disable that protection only if immediate keybind changes are
 # preferred.
 # https://docs.noctalia.dev/umbriel/configuration/#screencast
-#
+
 # [screencast]
 # disable_dynamic_confirmation = true
 
 # ==============================================================================
 # Outputs
+# ==============================================================================
+ 
 # Outputs are machine-specific. Run `umbriel outputs` to find names and modes.
 # https://docs.noctalia.dev/umbriel/outputs/
 
@@ -71,12 +78,13 @@ workspaces = 6
 
 # ==============================================================================
 # Appearance
+# ==============================================================================
+
 # Blur uses a smaller radius than the built-in default.
 # https://docs.noctalia.dev/umbriel/appearance/
 
 [appearance.blur]
 radius = 3
-
 # Optional title bar with modifier-free dragging and floating frame resizing.
 # [appearance.title_bar]
 # mode = "on" # Follow client decoration preferences.
@@ -114,6 +122,8 @@ radius = 3
 
 # ==============================================================================
 # Effects
+# ==============================================================================
+
 # Every effect is off until a preset is selected; border and window effects
 # scale with overview zoom. Include a bundled preset (adjust /usr for the
 # package prefix), then select it by name.
@@ -152,17 +162,28 @@ radius = 3
 
 # ==============================================================================
 # Input
+# ==============================================================================
+
 # Enable NumLock for the first physical keyboard; later devices inherit current locks.
 # https://docs.noctalia.dev/umbriel/input/
 
 # [input]
-#
-[input.keyboard]
-numlock_toggle = true
-layout = "us,ara"
-options = "grp:win_space_toggle"
 
-# Focus can follow the pointer across tiled, floating, and pinned windows.
+[input.keyboard]
+layout = "us,ara"
+numlock_toggle = true
+options = "grp:win_space_toggle"
+repeat_rate = 20
+repeat_delay = 300
+
+[input.touchpad]
+natural_scroll = true
+tap = true
+
+[input.cursor]
+# theme = "Breeze_light"
+size = 24
+
 
 # [input.focus]
 # follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
@@ -176,6 +197,8 @@ options = "grp:win_space_toggle"
 
 # ==============================================================================
 # Global shortcut overrides use exact application and shortcut IDs.
+# ==============================================================================
+
 # An empty value disables a shortcut; new IDs still require physical approval.
 
 # [global_shortcuts."org.example.App"]
@@ -184,10 +207,7 @@ options = "grp:win_space_toggle"
 
 # ==============================================================================
 # Keybinds
-# Defining this table replaces the built-in bind set, so every active bind that
-# should remain available is listed here.
-# Syntax: https://docs.noctalia.dev/umbriel/keybinds/
-# Actions: https://docs.noctalia.dev/umbriel/actions/
+# ==============================================================================
 
 [keybinds]
 
@@ -322,12 +342,10 @@ options = "grp:win_space_toggle"
 
 # ==============================================================================
 # Layout
-# New scrolling-layout windows start at half the output width. Without this
-# setting, each application chooses its starting width. Stacked columns retain
-# their most recently focused row when focus leaves and later returns.
-# https://docs.noctalia.dev/umbriel/layout/
+# ==============================================================================
+
 [layout]
-# mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
+mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
 extent_presets = [0.5, 1]
 
 # What a tiled or stacking window's own maximize button does: "column" uses
@@ -365,6 +383,8 @@ default_extent_fraction = 0.5
 
 # ==============================================================================
 # Window rules
+# ==============================================================================
+
 # Rules combine in order, with later values overriding earlier ones.
 # https://docs.noctalia.dev/umbriel/window-rules/
 
@@ -491,7 +511,8 @@ default_pinned = true
 
 # ==============================================================================
 # Layer rules
-# https://docs.noctalia.dev/umbriel/layer-rules/
+# ==============================================================================
+
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur = true
@@ -507,10 +528,8 @@ blur_optimized = false
 
 # ==============================================================================
 # Overview
-# Built-in overview and animation values are used. The top-left hot corner opens
-# the overview after a short delay.
-# Overview: https://docs.noctalia.dev/umbriel/workspaces-overview/
-# Animation: https://docs.noctalia.dev/umbriel/animation/
+# ==============================================================================
+
 [hot_corners.top_left]
 enabled = true
 delay_ms = 500
