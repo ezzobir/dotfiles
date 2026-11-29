@@ -181,8 +181,9 @@ natural_scroll = true
 tap = true
 
 [input.cursor]
+theme = "Bibata-Modern-Amber"
 # theme = "Breeze_light"
-size = 24
+size = 22
 
 
 # [input.focus]
@@ -559,3 +560,6 @@ action = "overview-open"
 # match.namespace = "^vicinae$"
 # dim_behind = 0.5
 # Window rules accept dim_behind too: https://docs.noctalia.dev/umbriel/window-rules-appearance/#dim-behind
+
+[effects]
+cursor = ""
