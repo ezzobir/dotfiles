@@ -198,6 +198,9 @@ options = "grp:win_space_toggle"
 
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 
+# Boomer
+"Mod+A" = { action = "spawn boomer", repeat = false }
+
 # "Mod+C" = "spawn noctalia msg setting-toggle"
 
 "Mod+Shift+Q" = { action = "window-close", repeat = false }
