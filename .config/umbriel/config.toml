@@ -240,13 +240,13 @@ options = "grp:win_space_toggle"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
 
-"Mod+Shift+H" = "column-move-left"
-"Mod+Shift+L" = "column-move-right"
+"Mod+Ctrl+H" = "column-move-left"
+"Mod+Ctrl+L" = "column-move-right"
 
-"Mod+Ctrl+H" = "window-move-left"
-"Mod+Ctrl+J" = "window-move-down"
-"Mod+Ctrl+K" = "window-move-up"
-"Mod+Ctrl+L" = "window-move-right"
+"Mod+Shift+H" = "window-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "window-move-right"
 
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
@@ -259,20 +259,23 @@ options = "grp:win_space_toggle"
 
 "Alt+Right" = "column-focus-tab-next"
 "Alt+Left" = "column-focus-tab-previous"
+"Alt+Shift+Right" = "column-move-tab-next"
+"Alt+Shift+Left" = "column-move-tab-previous"
 
 "Alt+L" = "column-focus-tab-next"
 "Alt+H" = "column-focus-tab-previous"
-"Alt+Shift+H" = "column-move-tab-previous"
+
 "Alt+Shift+L" = "column-move-tab-next"
+"Alt+Shift+H" = "column-move-tab-previous"
 
 # Window state and layout
 
 "Mod+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+Shift+V" = { action = "window-focus-switch-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+E" = { action = "window-toggle-maximize", repeat = false }
 "Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+E" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+F" = { action = "window-toggle-maximize", repeat = false }
 
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
