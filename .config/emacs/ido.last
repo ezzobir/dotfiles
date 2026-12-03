@@ -1,0 +1,59 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("/home/ezzobir/efs/programming/" . "typst/")
+ ("/home/ezzobir/efs/" . "programming/")
+ ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/" . "exercices/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/exercices/"
+ "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/"
+ "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/"
+ "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/exercices/"
+ "/home/ezzobir/efs/programming/typst/statistic_table/"
+ "/home/ezzobir/efs/programming/typst/"
+ "~/efs/programming/typst/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ "ex3.typ"
+ "ex2.typ"
+ "ex1.typ"
+ "exam_2ec_s1.typ"
+ "temp.typ"
+ "exam_2l_s1.typ"
+ "stat_table.typ"
+ "main.typ"
+ "head.typ"
+ "ex3.pdf"
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/exercices/" (27408 4910 256370 700000) "ex3.typ" "temp.typ" "ex2.typ" "ex1.typ" "../" "./")
+
+ ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/" (27404 54330 111009 739000) "exam_2ec_s1.typ" "exam_2ec_s1.pdf" "temp.typ" "exercices/" "head.typ" "../" "./")
+
+ ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/exercices/" (27407 58548 917271 287000) "temp.typ" "ex3.typ" "ex2.typ" "ex1.typ" "../" "./")
+
+ ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/" (27404 36808 519346 93000) "temp.typ" "head.typ" "exercices/" "exam_2l_s1.typ" "exam_2l_s1.pdf" "../" "./")
+
+ ("/home/ezzobir/efs/programming/typst/statistic_table/" (27407 14484 636711 608000) "stat_table.typ" "stat_table.pdf" "../" "./")
+
+ ("/home/ezzobir/efs/programming/typst/" (27407 11635 143654 113000) "main.typ" "statistic_table/" "main.pdf" "../" "./")
+
+ ("/home/ezzobir/efs/programming/" (27402 15623 447305 245000) "typst/" "../" "./")
+
+ ("/home/ezzobir/efs/" (27402 15623 447305 245000) "programming/" "repos/" "../" "./")
+
+ ("/home/ezzobir/" (27407 6506 553397 476000) ".python_history" ".nimble/" "Pictures/" "efs/" ".gitconfig" ".bashrc" ".bash_profile" "dotfiles/" ".ssh/" "Downloads/" ".cargo/" ".rustup/" ".config/" ".cache/" ".bash_history" ".local/" ".bash_logout" "../" "./")
+
+ ("~/efs/programming/typst/" (27402 16285 677208 958000) "main.typ" "main.pdf" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

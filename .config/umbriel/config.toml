@@ -67,10 +67,10 @@ QT_QPA_PLATFORM = "wayland"
 # workspaces = ["TERM", "WEB", "CODE", "CHAT", "MISC"]
 # workspaces = ["1", "2", "3", "4", "5"]
 workspaces = 6
-# mode = "2560x1440@144"
-# position = [0, 0]
-# scale = 1.25
-# vrr = "fullscreen"
+mode = "1366x768@60.003"
+position = [0, 0]
+scale = 1
+vrr = "fullscreen"
 # hdr = "auto"
 # sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
 # color_profile = "edid" # Or a factory ICC path; with sdr_gamut = "srgb" a characterized panel describes itself to tagged clients.
@@ -80,8 +80,10 @@ workspaces = 6
 # Appearance
 # ==============================================================================
 
-# Blur uses a smaller radius than the built-in default.
-# https://docs.noctalia.dev/umbriel/appearance/
+[appearance]
+prefer_no_csd = true
+# border_width = 3
+# corner_radius = 0
 
 [appearance.blur]
 radius = 3
@@ -219,10 +221,15 @@ size = 22
 
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 
+# "Mod+C" = { action = "spawn noctalia msg settings-toggle" }
+"Mod+Semicolon" = { action = "spawn noctalia msg settings-toggle" }
+
+# "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper" }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper" }
+
+
 # Boomer
 "Mod+A" = { action = "spawn boomer", repeat = false }
-
-# "Mod+C" = "spawn noctalia msg setting-toggle"
 
 "Mod+Shift+Q" = { action = "window-close", repeat = false }
 
@@ -279,7 +286,7 @@ size = 22
 
 # Tab groups
 
-"Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Tab" = { action = "column-toggle-tabbed", repeat = false }
 
 "Alt+Right" = "column-focus-tab-next"
 "Alt+Left" = "column-focus-tab-previous"
@@ -400,10 +407,10 @@ default_extent_fraction = 0.5
 [[window_rule]]
 blur = true
 
-[[window_rule]]
-match.app_id = "^dev.noctalia.Noctalia$"
-default_floating = true
-default_floating_size_px = { width = 1020, height = 900 }
+# [[window_rule]]
+# match.app_id = "^dev.noctalia.Noctalia$"
+# default_floating = true
+# default_floating_size_px = { width = 1020, height = 900 }
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"

@@ -270,3 +270,26 @@ there's a region, all lines that region covers will be duplicated."
 (use-package ghostel
   :ensure t)
 ;; ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+;; Open PDF files with Zathura
+;; ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;; For org-mode
+(add-to-list 'org-file-apps '("\\.pdf\\'" . "zathura %s"))
+;; For dired
+(add-to-list 'dired-guess-shell-alist-user
+             '("\\.pdf\\'" "zathura"))
+(add-to-list 'auto-mode-alist '("\\.pdf\\'" . fundamental-mode))
+;; For find-fie
+(defun my/open-pdf-with-zathura ()
+  "Open the current PDF file with Zathura."
+  (interactive)
+  (when buffer-file-name
+    (start-process "zathura" nil "zathura" buffer-file-name)
+    (kill-buffer)))
+
+(add-hook 'find-file-hook
+          (lambda ()
+            (when (and buffer-file-name
+                       (string-match-p "\\.pdf\\'" buffer-file-name))
+              (my/open-pdf-with-zathura))))
+;; ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
