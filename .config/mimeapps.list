@@ -1,5 +1,5 @@
 [Default Applications]
-application/pdf=org.pwmt.zathura.desktop
+application/pdf=sioyek.desktop
 image/avif=swayimg.desktop
 image/bmp=swayimg.desktop
 image/gif=swayimg.desktop
@@ -10,6 +10,7 @@ image/webp=swayimg.desktop
 inode/directory=yazi.desktop
 x-scheme-handler/file=yazi.desktop
 x-scheme-handler/mailto=firefox.desktop
+application/x-pdf=sioyek.desktop
 
 [Added Associations]
 image/avif=swayimg.desktop;

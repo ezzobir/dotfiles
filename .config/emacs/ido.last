@@ -2,6 +2,7 @@
 
 ;; ----- ido-last-directory-list -----
 (
+ ("/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/" . "coding/")
  ("/home/ezzobir/efs/programming/" . "typst/")
  ("/home/ezzobir/efs/" . "programming/")
  ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/" . "exercices/")
@@ -9,6 +10,8 @@
 
 ;; ----- ido-work-directory-list -----
 (
+ "/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/coding/"
+ "/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/notes/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/exercices/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/"
  "/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/03_2lp_le/s1/interos_exams/2026-2027/exam_2l_s1/"
@@ -20,6 +23,9 @@
 
 ;; ----- ido-work-file-list -----
 (
+ "hello_world.cpp"
+ "notes.typ"
+ "main.cpp"
  "ex3.typ"
  "ex2.typ"
  "ex1.typ"
@@ -27,13 +33,16 @@
  "temp.typ"
  "exam_2l_s1.typ"
  "stat_table.typ"
- "main.typ"
- "head.typ"
- "ex3.pdf"
 )
 
 ;; ----- ido-dir-file-cache -----
 (
+ ("/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/coding/" (27410 7095 497447 919000) "hello_world.cpp" "PPP.h" "../" "./")
+
+ ("/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/" (27410 5118 400818 753000) "notes/" "coding/" "README.md" "1C++_Books/" ".git/" "../" "./")
+
+ ("/home/ezzobir/efs/repos/github/ezzobir/ensia-roadmap/notes/" (27410 6985 468184 836000) "notes.typ" "notes.pdf" "../" "./")
+
  ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/exercices/" (27408 4910 256370 700000) "ex3.typ" "temp.typ" "ex2.typ" "ex1.typ" "../" "./")
 
  ("/home/ezzobir/efs/repos/github/ezzobir/secondary-school/01_Mathematics/2/02_2ec/s1/interos_exams/2026-2027/exam_2ec_s1/" (27404 54330 111009 739000) "exam_2ec_s1.typ" "exam_2ec_s1.pdf" "temp.typ" "exercices/" "head.typ" "../" "./")

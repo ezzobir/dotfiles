@@ -222,6 +222,7 @@ size = 22
 "Mod+D" = "spawn noctalia msg panel-toggle launcher"
 
 # "Mod+C" = { action = "spawn noctalia msg settings-toggle" }
+"Mod+C" = { action = "spawn flameshot gui" }
 "Mod+Semicolon" = { action = "spawn noctalia msg settings-toggle" }
 
 # "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper" }
